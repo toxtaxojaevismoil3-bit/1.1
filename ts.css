@@ -1,0 +1,44 @@
+.box{
+  position: relative;
+  width: 1000px;
+  height: 1000px;
+  margin: 100px auto;
+}
+.tort{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;        
+    top: 0;
+    left: 0;
+    animation-name: map;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+@keyframes map {
+  0%{
+  width: 100px;
+  height: 100px;
+  opacity: 0.5;
+  top: 0;
+  left: 0;
+
+  border-radius: 10%;
+  }
+  50%{
+  width: 100px;
+  height: 100px;
+  opacity: 0.8;
+  top: 120px;
+  left: 120px;
+  border-radius: 10%;
+  }
+  100%{
+  width: 100px;
+  height: 100px;
+  opacity: 1;
+  top: 120px;
+  left: 120px;
+  border-radius: 10%;
+  }
+}
